@@ -7,20 +7,20 @@
 <tr style="display:flex; justify-content:space-around; paddind:0;">
 <td style="padding:0; margin:0;">
 
-| Proje Adı                           | Proje Durumu                                 |
-| :-:                                 | :-:                                          |
-| [libft][libft_tree]                 | [![libft_badge]][libft_tree]                 |
-| [printf][printf_tree]               | [![printf_badge]][printf_tree]               |
+|              Proje Adı              |                 Proje Durumu                 |
+| :---------------------------------: | :------------------------------------------: |
+|         [libft][libft_tree]         |         [![libft_badge]][libft_tree]         |
+|        [printf][printf_tree]        |        [![printf_badge]][printf_tree]        |
 | [get_next_line][get_next_line_tree] | [![get_next_line_badge]][get_next_line_tree] |
-| [pipex][pipex_tree]                 | [![pipex_badge]][pipex_tree]                 |
-| [push_swap][push_swap_tree]         | [![push_swap_badge]][push_swap_tree]         |
-| [so_long][so_long_tree]             | [![so_long_badge]][so_long_tree]             |
-| [philosophers][philosophers_tree]   | [![philosophers_badge]][philosophers_tree]   |
-| [minishell][minishell_tree]         | [![minishell_badge]][minishell_tree]         |
-| [cub3d][cub3d_tree]                 | [![cub3d_badge]][cub3d_tree]                 |
-| [irc][irc_tree]                     | [![irc_badge]][irc_tree]                     |
-| [inception][inception_tree]         | [![inception_badge]][inception_tree]         |
-| [cpp][cpp_tree]                     | [![cpp_badge]][cpp_tree]                     |
+|         [pipex][pipex_tree]         |         [![pipex_badge]][pipex_tree]         |
+|     [push_swap][push_swap_tree]     |     [![push_swap_badge]][push_swap_tree]     |
+|       [so_long][so_long_tree]       |       [![so_long_badge]][so_long_tree]       |
+|  [philosophers][philosophers_tree]  |  [![philosophers_badge]][philosophers_tree]  |
+|     [minishell][minishell_tree]     |     [![minishell_badge]][minishell_tree]     |
+|         [cub3d][cub3d_tree]         |         [![cub3d_badge]][cub3d_tree]         |
+|           [irc][irc_tree]           |           [![irc_badge]][irc_tree]           |
+|     [inception][inception_tree]     |     [![inception_badge]][inception_tree]     |
+|           [cpp][cpp_tree]           |           [![cpp_badge]][cpp_tree]           |
 
 </td></tr>
 
@@ -50,4 +50,3 @@
 [cpp_badge]: https://img.shields.io/badge/MODULES-3498db?style=for-the-badge&logoColor=white
 
 </table>
-
